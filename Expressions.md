@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 A lot of expressions to give you access to whatever you need! And if you don't find what you need, add it as a suggestion in our issue tracker!
 
 ##Ads
