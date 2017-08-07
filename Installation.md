@@ -1,5 +1,3 @@
-# Installation
-
 ## Installation for new Construct3 projects
 
 [Download the plugin](plugin/airconsole.c3addon) and add it to your Construct3 project
