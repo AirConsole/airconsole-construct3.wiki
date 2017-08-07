@@ -5,6 +5,7 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 
 **IsAdShowing** : Returns 1 if ads are currently being displayed or 0 if not
 
+
 ## Data
 **IsMultipartMessage** : Returns 1 if the last received message has more than 1 property, otherwise returns 0
 
@@ -16,8 +17,10 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 
 **MessageHasProperty** : **PARAM string propertyName** Returns 1 if the last received message has the specified property set, otherwise returns 0
 
+
 ## Highscores
 **GetHighscores** : Returns a JSON converted C3Dictionary of the last loaded highscores
+
 
 ## Ids
 **ConvertDeviceIdToPlayerNumber** : **PARAM int deviceId** Converts the specified deviceId to its server attributed player number
@@ -34,11 +37,14 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 
 **GetMessagePropertiesCount** : Return how many properties the last received message contains
 
+
 ## Persistent data
 **GetPersistentData** : Returns a JSON converted C2Dictionary of the last loaded persistent data
 
+
 ## Plugin
 **IsPluginOffline** : Returns 1 if the plugin loaded as offline, otherwise 0
+
 
 ## Profile
 **GetNickname** : **PARAM int deviceId** Returns the nickname of the specified deviceId
@@ -48,6 +54,7 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 **GetUID** : **PARAM int deviceId** Returns the UID of the specified deviceId
 
 **IsPremium** : **PARAM int deviceId** Returns 1 if the specified deviceId is a premium user, otherwise returns 0
+
 
 ## System
 **GetServerTime** : Returns the current time of the game server. This allows you to have a synchronized clock. You can send the server time in a message to know exactly at what point something happened on a controller. To use this action you need to enable the 'Synchronize time' property in the plugin properties. Only usable on controllers
