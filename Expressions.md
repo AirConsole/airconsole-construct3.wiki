@@ -25,7 +25,7 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 ## Ids
 **ConvertDeviceIdToPlayerNumber** : **PARAM int deviceId** Converts the specified deviceId to its server attributed player number
 
-**ConvertPlayerNumberToDeviceId** : **PARAM int playerNumber Converts the specified playerNumber to its server attributed device id
+**ConvertPlayerNumberToDeviceId** : **PARAM int playerNumber** Converts the specified playerNumber to its server attributed device id
 
 **DeviceId** : Returns the device id that last triggered an AirConsole plugin condition
 
