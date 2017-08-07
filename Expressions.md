@@ -33,7 +33,7 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 
 **GetControllerDeviceIds()** : Returns a JSON converted C3Array of all deviceIds that have loaded your game
 
-**GetMasterControllerDeviceID()** : Returns the deviceId of the master controller
+**GetMasterControllerDeviceId()** : Returns the deviceId of the master controller
 
 **GetMessagePropertiesCount()** : Return how many properties the last received message contains
 
