@@ -2,20 +2,26 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 
 ## Ads
 **AdShown** : Returns 1 if the last call to show ads actually showed ads. If ads weren't shown it returns 0
+
 **IsAdShowing** : Returns 1 if ads are currently being displayed or 0 if not
 
 ## Data
- **IsMultipartMessage** : Returns 1 if the last received message has more than 1 property, otherwise returns 0
- **Message** : Returns the last received message
- **MessageAsJSON** : Returns the last message as a JSON string
- **MessageAtProperty** : **PARAM string propertyName** Returns the last message value at specified property
- **MessageHasProperty** : **PARAM string propertyName** Returns 1 if the last received message has the specified property set, otherwise returns 0
+**IsMultipartMessage** : Returns 1 if the last received message has more than 1 property, otherwise returns 0
+
+**Message** : Returns the last received message
+
+**MessageAsJSON** : Returns the last message as a JSON string
+
+**MessageAtProperty** : **PARAM string propertyName** Returns the last message value at specified property
+
+**MessageHasProperty** : **PARAM string propertyName** Returns 1 if the last received message has the specified property set, otherwise returns 0
 
 ## Highscores
 **GetHighscores** : Returns a JSON converted C3Dictionary of the last loaded highscores
 
 ## Ids
 **ConvertDeviceIdToPlayerNumber** : **PARAM int deviceId** Converts the specified deviceId to its server attributed player number
+
 **ConvertPlayerNumberToDeviceId** : **PARAM int playerNumber Converts the specified playerNumber to its server attributed device id
 **DeviceId** : Returns the device id that last triggered an AirConsole plugin condition
 **GetActivePlayerDeviceIds** : Returns a JSON converted C3Array of deviceIds of the active player previously set by the screen by calling setActivePlayers. The first deviceId in the array is the first player, the second deviceId in the array is the second player etc etc
