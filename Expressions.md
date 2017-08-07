@@ -5,11 +5,11 @@ A lot of expressions to give you access to whatever you need! And if you don't f
 **IsAdShowing** : Returns 1 if ads are currently being displayed or 0 if not
 
 ## Data
-**IsMultipartMessage** : Returns 1 if the last received message has more than 1 property, otherwise returns 0
-**Message** : Returns the last received message
-**MessageAsJSON** : Returns the last message as a JSON string
-**MessageAtProperty** : **PARAM string propertyName** Returns the last message value at specified property
-**MessageHasProperty** : **PARAM string propertyName** Returns 1 if the last received message has the specified property set, otherwise returns 0
+ **IsMultipartMessage** : Returns 1 if the last received message has more than 1 property, otherwise returns 0
+ **Message** : Returns the last received message
+ **MessageAsJSON** : Returns the last message as a JSON string
+ **MessageAtProperty** : **PARAM string propertyName** Returns the last message value at specified property
+ **MessageHasProperty** : **PARAM string propertyName** Returns 1 if the last received message has the specified property set, otherwise returns 0
 
 ## Highscores
 **GetHighscores** : Returns a JSON converted C3Dictionary of the last loaded highscores
