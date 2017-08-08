@@ -63,4 +63,4 @@ Coming soon, work in progress
 
 
 ## System
-**Is controller**: True if the plugin property 
+**Is controller**: True if the plugin property "Is controller" is enabled
