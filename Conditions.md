@@ -47,20 +47,20 @@ Coming soon, work in progress
 
 
 ## Plugin
-**Is plugin offline**:
+**Is plugin offline**: True if the plugin loaded as offline. Maybe soon deprecated! As of version 1.7.0.1 of no use as the API is provided in the plugin
 
 
 ## Signalling
-**On connect**:
+**On connect**: Triggered when a device connects
 
-**On device disconnected**:
+**On device disconnect (deviceId)**: Triggered when deviceId disconnects
 
-**On disconnect**:
+**On disconnect**: Triggered when any device disconnect
 
-**On premium connect**:
+**On premium connect**: Triggered when a premium user connects
 
-**On too many players**:
+**On too many players**: Triggered when a device connects and the plugin property "Max player" is reached
 
 
 ## System
-**Is controller**:
+**Is controller**: True if the plugin property 
