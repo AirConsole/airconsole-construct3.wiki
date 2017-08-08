@@ -31,19 +31,19 @@ Coming soon, work in progress
 
 **On message**: Triggered when getting a message
 
-**On message from (deviceId)**: Triggered when getting dg
+**On message from (deviceId)**: Triggered when getting a message from the specified deviceId
 
-**On message from is**:
+**On message from is (propertyName, propertyValue, deviceId)**: Triggered when getting a message with propertyName = propertyValue from the specified deviceId
 
-**On message has property**:
+**On message has property (propertyName)**: Triggered when getting a message that has the specified property set
 
-**On message is**:
+**On message is (propertyName, propertyValue)**: Triggered when getting a message with propertyName = propertyValue
 
 
 ## Persistent data
-**On persistent data loaded**:
+**On persistent data loaded**: Triggered when persistent data are loaded
 
-**On persistent data stored**:
+**On persistent data stored**: Triggered when persistent data are stored server side
 
 
 ## Plugin
