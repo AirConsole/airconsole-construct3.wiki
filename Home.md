@@ -1,6 +1,3 @@
-**ATTENTION:** THIS PLUGIN IS NOT MAINTAINED ANYMORE. We, however, appreciate any pull requests. Thank you for your understanding
-
-
 # AirConsole plugin for Construct3
 
 ## Introduction
